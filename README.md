@@ -25,7 +25,7 @@ Ingress) statt manuellem Docker-Run.
    siehe Haupt-Repo für die weiteren Schritte (Fahrzeug anlegen etc.)
 
 > **Dazu passend:** [Lademonitor-HA](https://github.com/iDomi94/Lademonitor-HA)
-> (HACS-Integration) holt Statistik-Sensoren (Kosten/Verbrauch/km) direkt in
+> (Integration aus dem Home Assistant Marketplace) holt Statistik-Sensoren (Kosten/Verbrauch/km) direkt in
 > HA und ersetzt den bisherigen `rest_command`-Aufruf mit manuellem
 > Bearer-Token durch einen normalen Service
 > (`lademonitor.push_charging_session`) – deren README enthält eine
